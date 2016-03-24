@@ -54,10 +54,12 @@ Contribute by Layne Song and Cyrus Cai
 
 >
 #V1.1
+
 **Requirement**
 * A fun logo/icon/mascot
-* At least one custom directive
+* Integration x3 Oauth (one-per pair)
 * Mobile ready
 * Documentation in the README.md/wiki page
 * Automated testing(Jasmine, Karma, Protractor)
-* Integration x3 Oauth (one-per pair)
+* At least one custom directive(optional)
+
